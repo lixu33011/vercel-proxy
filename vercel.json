@@ -1,23 +1,14 @@
 {
-  "functions": {
-    "app/route.ts": {
-      "maxDuration": 60,  // 延长函数超时时间（最大60秒）
-      "memory": 1024      // 增加内存分配，提升代理性能
-    }
-  },
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        {
-          "key": "X-Proxy-Server",
-          "value": "Vercel"
-        },
         {
           "key": "Cache-Control",
           "value": "no-cache, no-store, must-revalidate"
         }
       ]
     }
-  ]
+  ],
+  "trailingSlash": false
 }
